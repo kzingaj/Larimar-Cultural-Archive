@@ -8,10 +8,6 @@ Larimar Cultural Archive is a verified database of the written works of Afrodesc
 An MDV Lab project. 
 
 ---
-
-Authors in the diasporas (for example New York, Miami, Montreal, Paris) are listed under the country they come from.
-
----
 ## Status
 
 **Active development.**
