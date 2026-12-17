@@ -1,6 +1,7 @@
 # LCA1.0
 ---
 Decolonial archive infrastructure for and by Afro Dominican women and femmes, and their diasporas.  
+
 ---
 Larimar Cultural Archive is a verified database of the written works of Afrodescendant women and femmes from the Dominican Republic, and their diasporas. Meant for writers, researchers, students, educators. LCA is in its early stages and continues to grow. 
 
