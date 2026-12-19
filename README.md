@@ -12,7 +12,7 @@ An MDV Lab project.
 
 **Active development.**
 
-Project has reached Phase 3 of 4. 
+Project has reached Phase 3 of 4. Private repository kept.
 
 ---
 **Kzinga K. A. Jimenez** · Founder & System Architect · 2026
