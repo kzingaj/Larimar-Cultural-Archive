@@ -12,4 +12,4 @@ Larimar Cultural Archive 1.0 Beta: Phase 3 of 4.
 
 ---
 
-**Kzinga K. A. Jimenez** · Founder & System Architect · 2026
+**Kzinga K. A. Jimenez** · Founder & System Architect · 2027
